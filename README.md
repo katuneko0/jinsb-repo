@@ -15,3 +15,4 @@ Includes: PullOver Pad, MilkyWay Pro, AppData, 2nd Clock Fix, Reverse Island, Lo
 LockLyrics is MIT licensed (see LICENSE). Other tweaks remain under their
 respective authors' licenses. Lyrics are fetched at runtime from
 [LRCLIB](https://lrclib.net) and are not redistributed here.
+Track and artist names may be resolved via the iTunes Search API.
